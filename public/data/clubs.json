@@ -271,5 +271,24 @@
     "shortName": "FG Kissing",
     "website": null,
     "contact": null
+  },
+  {
+    "id": "bfv-fuerstenfeldbruck",
+    "name": "Bezirksfischereiverein Fürstenfeldbruck",
+    "shortName": "BFV Fürstenfeldbruck",
+    "website": "https://www.fischereiverein-ffb.de",
+    "contact": "Klosterstraße, 82256 Fürstenfeldbruck, 08141 150500, kontakt@fischereiverein-ffb.de"
+  },
+  {
+    "id": "fv-pilsensee-woerthsee",
+    "name": "Fischereiverein Pilsensee-Wörthsee",
+    "shortName": "FV Pilsensee-Wörthsee",
+    "website": "https://www.fischereiverein-pw.de",
+    "contact": "An den Weihern 1, 82229 Seefeld, 08152 78214"
+  },
+  {
+    "id": "fg-ammersee",
+    "name": "Fischereigenossenschaft Ammersee",
+    "shortName": "FG Ammersee"
   }
 ]

@@ -152,6 +152,11 @@ export const UPPER_BAVARIA_WATERS = new Set([
   'lfv-paar-4',
   'lwfv-lech-scheuring',
   'pfk-verlorener-bach',
+  'bfvf-amper',
+  'bfvf-pucher-meer-1',
+  'fvpw-pilsensee',
+  'fvpw-woerthsee',
+  'fgam-ammersee',
 ])
 
 export function protectionAreaOf(water: WaterFeature): ProtectionAreaId {

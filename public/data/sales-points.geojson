@@ -857,7 +857,9 @@
           "fva-lech-22-23",
           "fva-lochbach-1",
           "fva-lochbach-2",
-          "fva-wertach-grossaitingen"
+          "fva-wertach-grossaitingen",
+          "fvpw-pilsensee",
+          "fvpw-woerthsee"
         ],
         "coordinatesApproximate": false
       },
@@ -950,7 +952,9 @@
         "openingHoursNote": "Laut Filialseite donnerstags und freitags eventuell bis 19:30 Uhr.",
         "waterIds": [
           "fva-lech-22-23",
-          "fva-lochbach-1"
+          "fva-lochbach-1",
+          "fvpw-pilsensee",
+          "fvpw-woerthsee"
         ],
         "coordinatesApproximate": false
       },
@@ -2300,6 +2304,232 @@
         "coordinates": [
           10.85876,
           48.06995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "fvpw-campingplatz-pilsensee",
+        "name": "Campingplatz Pilsensee",
+        "address": "Am Pilsensee 2, 82229 Seefeld",
+        "phone": "08152 999741",
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fvpw-pilsensee",
+          "fvpw-woerthsee"
+        ],
+        "coordinatesApproximate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.19876,
+          48.02905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "akm-muenchen",
+        "name": "AKM Angel- und Ködermarkt",
+        "address": "Riesenfeldstr. 75, 80809 München",
+        "phone": "089 532480",
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fvpw-pilsensee",
+          "fvpw-woerthsee"
+        ],
+        "coordinatesApproximate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5617,
+          48.18565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "steinebacher-obst",
+        "name": "Steinebacher Obst",
+        "address": "Seestr. 16, 82237 Wörthsee",
+        "phone": "08153 990969",
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fvpw-pilsensee",
+          "fvpw-woerthsee"
+        ],
+        "coordinatesApproximate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.20098,
+          48.06555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "angelcenter-weiss",
+        "name": "Angelcenter Weiss",
+        "address": "Ludwig-Thoma-Str. 38, 85221 Dachau",
+        "phone": "08131 79914",
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fvpw-pilsensee",
+          "fvpw-woerthsee"
+        ],
+        "coordinatesApproximate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.43743,
+          48.26359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "strandbad-raabe",
+        "name": "Kiosk am Strandbad Raabe",
+        "address": "Seestr. 97, 82237 Wörthsee",
+        "phone": "0152 28779009",
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fvpw-pilsensee",
+          "fvpw-woerthsee"
+        ],
+        "coordinatesApproximate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.19944,
+          48.07047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "biss-und-drill",
+        "name": "BISS und DRILL Angelsport",
+        "address": "Hauptstr. 15, 82319 Starnberg",
+        "phone": "0151 11033110",
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fvpw-pilsensee",
+          "fvpw-woerthsee"
+        ],
+        "coordinatesApproximate": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.34163,
+          47.9988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "fischerei-schlamp",
+        "name": "Fischerei Schlamp",
+        "address": "Seestr. 41, 82211 Herrsching",
+        "phone": "08152 969533",
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fgam-ammersee"
+        ],
+        "coordinatesApproximate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.17075,
+          47.99534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cafe-forster-schondorf",
+        "name": "Café Forster",
+        "address": "An der Point 2, 86938 Schondorf",
+        "phone": "08192 219",
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fgam-ammersee"
+        ],
+        "coordinatesApproximate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.10052,
+          48.0549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "fischmeisterei-utting",
+        "name": "Fischmeisterei Utting",
+        "address": "Im Freizeitgelände 10, 86919 Utting",
+        "phone": "08806 9599399",
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fgam-ammersee"
+        ],
+        "coordinatesApproximate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.09666,
+          48.02899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "fischerei-marx-utting",
+        "name": "Fischerei Marx",
+        "address": "Seestr. 17, 86919 Utting",
+        "phone": null,
+        "openingHours": [],
+        "openingHoursNote": "Öffnungszeiten nicht angegeben.",
+        "waterIds": [
+          "fgam-ammersee"
+        ],
+        "coordinatesApproximate": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.09676,
+          48.02542
         ]
       }
     }
